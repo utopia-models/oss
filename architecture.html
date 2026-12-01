@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Architecture · Utopia Models</title>
+<meta name="description" content="How the five parts of the Eagle stack fit together: Eagle Eye, the resource kit, One-Shot, Vizier and Agent Eagle.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Instrument+Serif:ital@1&family=Geist:wght@400;500&family=Geist+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:title" content="Architecture · Utopia Models"><meta property="og:description" content="Vizier, Eagle Eye and dispatch-runtime: MIT licensed, demo data only."><meta property="og:url" content="https://oss.utopiamodels.ai/architecture.html"><meta name="theme-color" content="#0b0b0a">
+</head>
+<body class="bg-ink text-linen font-sans antialiased">
+<header class="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-6 pt-6 text-sm text-linen/70">
+  <a class="font-display font-bold text-linen" href="https://utopiamodels.ai">Utopia Models</a>
+  <nav class="flex flex-wrap gap-x-6 gap-y-2"><a class="text-gold" href="https://oss.utopiamodels.ai">Open source</a><a class="hover:text-gold" href="https://services.utopiamodels.ai">Services</a><a class="hover:text-gold" href="https://docs.utopiamodels.ai">Docs</a><a class="hover:text-gold" href="https://live.utopiamodels.ai">Live</a></nav>
+</header>
+<body class="bg-ink text-linen font-sans antialiased">
+<header class="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-6 pt-6 text-sm text-linen/70">
+  <a class="font-display font-bold text-linen" href="https://utopiamodels.ai">Utopia Models</a>
+  <nav class="flex flex-wrap gap-x-6 gap-y-2"><a class="text-gold" href="https://oss.utopiamodels.ai">Open source</a><a class="hover:text-gold" href="https://services.utopiamodels.ai">Services</a><a class="hover:text-gold" href="https://docs.utopiamodels.ai">Docs</a><a class="hover:text-gold" href="https://live.utopiamodels.ai">Live</a></nav>
+</header>
+<main class="mx-auto max-w-4xl px-6 py-12 md:py-20">
+  <p class="font-mono text-xs uppercase tracking-widest text-gold">oss.utopiamodels.ai/architecture</p>
+  <h1 class="font-display font-extrabold text-5xl md:text-7xl mt-4 leading-none">Five parts, one chain.</h1>
+  <p class="font-serif italic text-gold text-2xl md:text-3xl mt-4">From a hunted job to a sent message.</p>
+  <p class="mt-6 max-w-2xl text-linen/80">The Eagle stack is five repositories. They meet at plain files and HTTP, so each can be read, run or replaced alone.</p>
+
+  <pre class="mt-8 overflow-x-auto rounded-xl border border-linen/15 bg-linen/5 p-5 font-mono text-sm leading-relaxed">hunt (public job feeds)
+   -> job row                         [Eagle Eye shows it]
+   -> script built from the kit       [Resource kit]
+   -> teleprompter                     [Vizier]
+   -> you record one take              [Agent Eagle arms and checks it]
+   -> take consumer: checks, render, publish, queue the send   [One-Shot]
+   -> send and reply rows come back to the screen              [Eagle Eye]</pre>
+
+  <div class="mt-12 grid grid-cols-1 gap-6">
+    <article class="min-w-0 rounded-xl border border-linen/15 p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="font-display font-bold text-2xl">1. Eagle Eye</h2></div>
+      <p class="mt-2 text-linen/80">The screen. One JSON feed drives it: hunts on the outer ring, roosts on the inner. It reads state and never writes it.</p>
+      <p class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm"><a class="text-gold underline" href="https://github.com/utopia-models/eagle-eye">Source</a></p>
+    </article>
+    <article class="min-w-0 rounded-xl border border-linen/15 p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="font-display font-bold text-2xl">2. Resource kit</h2></div>
+      <p class="mt-2 text-linen/80">What we copy, clone, fork or run. Every plan starts from a lookup here before any web search.</p>
+      <p class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm"><a class="text-gold underline" href="https://github.com/utopia-models/resource-kit">Source</a></p>
+    </article>
+    <article class="min-w-0 rounded-xl border border-linen/15 p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="font-display font-bold text-2xl">3. One-Shot</h2></div>
+      <p class="mt-2 text-linen/80">The chain from a hunted job to a sent message: a script is built, you record one take, the consumer checks, renders, publishes and queues the send.</p>
+      <p class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm"><a class="text-gold underline" href="https://github.com/utopia-models/one-shot">Source</a></p>
+    </article>
+    <article class="min-w-0 rounded-xl border border-linen/15 p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="font-display font-bold text-2xl">4. Vizier</h2></div>
+      <p class="mt-2 text-linen/80">A display-only teleprompter. Any agent drives it over HTTP or MCP; it never decides anything.</p>
+      <p class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm"><a class="text-gold underline" href="https://github.com/utopia-models/vizier">Source</a></p>
+    </article>
+    <article class="min-w-0 rounded-xl border border-linen/15 p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="font-display font-bold text-2xl">5. Agent Eagle</h2></div>
+      <p class="mt-2 text-linen/80">The operator agent at the recording desk: arms the take, watches picture and microphone, and refuses a take that would come out bad.</p>
+      <p class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm"><a class="text-gold underline" href="https://github.com/utopia-models/agent-eagle">Source</a></p>
+    </article>
+  </div>
+
+  <p class="mt-8 max-w-2xl text-sm text-linen/70">Only code and demo data are public. Real jobs, contacts, transcripts, device addresses and credentials stay in the private deployment.</p>
+  <footer class="mt-16 flex flex-wrap gap-x-6 gap-y-2 border-t border-linen/15 pt-6 text-sm text-linen/70">
+    <a class="hover:text-gold" href="https://oss.utopiamodels.ai">All open source</a>
+    <a class="hover:text-gold" href="https://utopiamodels.ai">utopiamodels.ai</a>
+    <a class="hover:text-gold" href="https://github.com/utopia-models">GitHub</a>
+  </footer>
+</main>
+</body>
+</html>

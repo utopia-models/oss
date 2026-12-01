@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Open source · Utopia Models</title>
-<meta name="description" content="The open-source repos from Utopia Models: Eagle Eye, Vizier, dispatch-runtime and the resource kit.">
+<meta name="description" content="The open-source repos from Utopia Models: Eagle Eye, Vizier, One-Shot, Agent Eagle, dispatch-runtime and the resource kit.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Instrument+Serif:ital@1&family=Geist:wght@400;500&family=Geist+Mono&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
@@ -55,7 +55,25 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
       <p class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm"><a class="text-gold underline" href="https://github.com/utopia-models/resource-kit">Source</a><a class="text-gold underline" href="https://github.com/utopia-models/resource-kit/blob/main/map.yaml">map.yaml</a></p>
     </article>
 
+    <article class="min-w-0 rounded-xl border border-linen/15 p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="font-display font-bold text-2xl">One-Shot</h2><span class="font-mono text-xs text-gold">Apache-2.0</span></div>
+      <p class="mt-2 text-linen/80">One recorded take in, a published video and a queued message out. The take consumer, the formula runner and the publisher. Published to be read; hosts and users are placeholders.</p>
+      <pre class="mt-4 whitespace-pre-wrap break-all rounded-lg bg-linen/5 p-4 font-mono text-sm">git clone https://github.com/utopia-models/one-shot
+# read ON-TAKE.md, then formula/formulas/vsl.json</pre>
+      <p class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm"><a class="text-gold underline" href="https://github.com/utopia-models/one-shot">Source</a></p>
+    </article>
+
+    <article class="min-w-0 rounded-xl border border-linen/15 p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="font-display font-bold text-2xl">Agent Eagle</h2><span class="font-mono text-xs text-gold">Apache-2.0</span></div>
+      <p class="mt-2 text-linen/80">The recording-desk agent: take loop, preflight, QA and lint tools, a file-spool job queue and a self test. Conversation data and device addresses removed.</p>
+      <pre class="mt-4 whitespace-pre-wrap break-all rounded-lg bg-linen/5 p-4 font-mono text-sm">git clone https://github.com/utopia-models/agent-eagle
+# read desk/VSL-RUNBOOK.md, then desk/README.md</pre>
+      <p class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm"><a class="text-gold underline" href="https://github.com/utopia-models/agent-eagle">Source</a></p>
+    </article>
+
   </div>
+
+  <p class="mt-8 text-sm"><a class="text-gold underline" href="/architecture.html">How the five parts fit together: the architecture page</a></p>
 
   <footer class="mt-16 flex flex-wrap gap-x-6 gap-y-2 border-t border-linen/15 pt-6 text-sm text-linen/70">
     <a class="hover:text-gold" href="https://utopiamodels.ai">utopiamodels.ai</a>

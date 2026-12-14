@@ -1,0 +1,7 @@
+name: brand-lint
+on:
+  pull_request:
+  push: { branches: [main] }
+jobs:
+  brand-lint:
+    uses: utopia-models/brand/.github/workflows/brand-lint.yml@main
